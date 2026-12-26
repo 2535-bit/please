@@ -1,7 +1,6 @@
 # Indian School Al Maabela: website redesign proposal
 
-A student's unofficial redesign proposal for the Indian School Al Maabela website.
-This is **not** the school's official website.
+A student's redesign proposal for the Indian School Al Maabela website.
 
 - Live preview: https://jazzy-peony-66229f.netlify.app
 - Official school website: https://www.indianschoolmaabela.com/
